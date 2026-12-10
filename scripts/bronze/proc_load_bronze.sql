@@ -145,3 +145,7 @@ BEGIN
     END CATCH
     SET @batch_end_time = GETDATE();
 END;
+
+
+-- LOAD Separately
+EXEC bronze.load_bronze 
